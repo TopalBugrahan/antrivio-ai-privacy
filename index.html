@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Antrivio AI Gizlilik Politikası</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font: 100%/1.65 system-ui, sans-serif;
+      color: #f8fafc;
+      background: #0b0f14;
+    }
+    body { margin: 0; }
+    main { width: min(44rem, calc(100% - 2.5rem)); margin-inline: auto; padding-block: 3rem; }
+    h1 { max-width: 24ch; font-size: clamp(2rem, 6vw, 3.5rem); line-height: 1.12; }
+    h2 { font-size: 1.35rem; line-height: 1.3; }
+    h1, h2 { margin-block: 0 1rem; }
+    p, li { overflow-wrap: anywhere; }
+    section { margin-block-start: 2rem; padding-block-start: 1.5rem; border-top: 1px solid #344151; }
+    ul { padding-inline-start: 1.4rem; }
+    li + li { margin-block-start: .75rem; }
+    a { color: #d0f565; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Antrivio AI Gizlilik Politikası</h1>
+      <p><strong>Geliştirici ve veri sorumlusu</strong><br>Buğrahan Topal</p>
+      <p><strong>Yürürlük tarihi</strong><br><time datetime="2026-12-07">7 Aralık 2026</time></p>
+      <p>Bu politika Antrivio AI Android uygulamasının hesap, sağlık ve fitness kayıtları, yapay zekâ özellikleri ve teknik verileri nasıl işlediğini açıklar. Gizlilikle ilgili sorularınızı <a href="mailto:bugrahantopal.dev@gmail.com">bugrahantopal.dev@gmail.com</a> adresine iletebilirsiniz.</p>
+    </header>
+
+    <section>
+      <h2>Hesap ve cihaz bilgileri</h2>
+      <p>Google ile oturum açtığınızda Google hesap tanımlayıcısı, e-posta adresi ve sağlanan profil bilgileri hesabı açmak veya doğrulamak için Supabase Auth ile işlenir. Mevcut e-posta hesaplarında giriş ve parola işlemlerini Supabase Auth yürütür. Hesap kimliği, oturum bilgileri ve uygun cihazlarda hesap kurtarma için kullanılan açık doğrulama anahtarı güvenlik amacıyla işlenir. Görünen adınız, ölçü birimi tercihleriniz ve onayladığınız hesap saat dilimi hesabınızla ilişkilidir. Uygulama dili ve tanıtım tercihi cihazda tutulur. Saat dilimi telefonun işletim sistemi ayarından okunur.</p>
+    </section>
+
+    <section>
+      <h2>Antrenman, ölçüm ve beslenme verileri</h2>
+      <ul>
+        <li><strong>Anket ve antrenman:</strong> Yaş, boy, kilo, cinsiyet, hedef, deneyim, etkinlik düzeyi, ekipman, seçtiğiniz günler, varsa sağlık uyarıları, alerji ve beslenme tercihleri ile yazdığınız notlar kişiselleştirme için kullanılır. Anketin yerel kopyası şifreli tutulur. Plan üretimini başlattığınızda gerekli anket alanları, üretim kaydı ve sonuç hesabınızla ilişkilendirilir. Antrenman günleri, tamamlanma kayıtları ve ölçülen seans süreleri ilerleme geçmişini oluşturur. Ağırlık, tekrar veya süre gibi egzersiz performansının hesabınıza aktarımı <strong>Performansı kaydet</strong> işlemiyle başlar. Açık seans ve yerel taslaklar cihazda şifreli tutulur.</li>
+        <li><strong>Ölçümler, beslenme ve su:</strong> Girdiğiniz kilo, isteğe bağlı kas ve yağ ölçümleri, yiyecek, öğün ve su kayıtları, favoriler, hedefler ve onayladığınız planlar hesabınızda tutulur. Beslenme planı istediğinizde onayladığınız profil ve gerekiyorsa sizin verdiğiniz gebelik, emzirme veya sağlık uzmanının belirlediği hedef bilgileri kullanılır. Su hatırlatıcısı ve özel kap ayarları cihazda saklanır. Hatırlatıcılar, bildirim izni verildiğinde cihazda planlanır.</li>
+        <li><strong>Ürün etiketi katkıları:</strong> Elle girdiğiniz ürün adı, marka ve etiket değerleri özel bir inceleme kuyruğuna da alınır. Onaylanan ürün bilgileri ortak katalogda aranabilir. Tüketim miktarı, tüketim tarihi ve hesap kimliği ortak katalogda gösterilmez. Günlük kaydını silmek ürün katkısını geri çekmez. Hesabınızı sildiğinizde katkınız ve varsa ona bağlı katalog yayını kaldırılır. Başka kullanıcıların geçmiş günlüklerine kaydedilmiş ürün bilgileri o kayıtların parçası olarak kalır.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Yapay zekâ, mikrofon ve yemek fotoğrafları</h2>
+      <p>Program, beslenme planı, Koç yanıtı, egzersiz alternatifi veya yemek fotoğrafı analizi istediğinizde, isteği işlemek için gerekli bilgi Supabase üzerinden OpenRouter ve modeli çalıştıran sağlayıcıya iletilir. Antrenman, egzersiz ve beslenme isteklerinde DeepSeek, Mental Destek'te Z.AI modelleri kullanılır. Yapılandırılmış model isteği hesap kimliğinizi, e-postanızı ve oturum anahtarınızı içermez. Mesaj veya notunuza yazdığınız kişisel bilgiler o metinle birlikte iletilir.</p>
+      <ul>
+        <li><strong>Antrenman Koçu</strong> konuşmadaki mesajları ve ihtiyaç duyulduğunda anket veya kayıtlı program profilini, antrenman programını, seçili günleri, ölçüm ve egzersiz geçmişinden örnekleri ve hedefleri kullanır. Plan veya hedef değişikliği için ayrıca onayınız istenir.</li>
+        <li><strong>Mental Destek</strong> o konuşmadaki mesajları, yanıt dilini ve seçtiğiniz konuşma tarzını kullanır. Anket, antrenman, ölçüm ve performans geçmişi bu moda otomatik olarak eklenmez.</li>
+        <li><strong>Dikte</strong> mikrofon izniyle, desteklenen cihazlarda Google ML Kit kullanarak sesi cihazda yazıya çevirir. Antrivio ses dosyası oluşturmaz veya sesi sunucuya yüklemez. Gönder'i seçtiğinizde taslak metin Koç mesajı olarak iletilir.</li>
+        <li><strong>Yemek fotoğrafı analizi</strong> erişiminiz varsa ve analizi başlatırsanız, seçtiğiniz veya çektiğiniz görüntünün küçültülmüş ve dosya üst verileri çıkarılmış kopyasını gönderir. Görselin içinde görünen ayrıntılar görüntünün parçasıdır. Kamera cihazda geçici bir dosya kullanabilir. Antrivio görseli sunucuda arşivlemez. Sonuç en çok 24 saat yeniden açılabilir. Günlüğe kaydettiğiniz tahmin ayrı bir beslenme kaydı olarak saklanır.</li>
+      </ul>
+      <p>Olağan Koç konuşmaları uygulama belleğinde tutulur. Yeni sohbet, çıkış veya uygulama sürecinin sona ermesi ilgili konuşma belleğini temizler. Antrivio sunucusunda olağan sohbet arşivi bulunmaz. OpenRouter'a istekler içerik depolamayı kapatan ve model sağlayıcısına sıfır içerik saklama şartı koyan ayarlarla gönderilir. Kullanım ve maliyet için içerik içermeyen teknik sayaçlar tutulur. <a href="https://openrouter.ai/docs/guides/features/zdr">OpenRouter veri saklama açıklaması</a></p>
+      <p><strong>Yanıt bildirimi:</strong> Bir Koç yanıtını bildirip onayladığınızda gösterilen yanıt metni, hesap ve yanıt tanımlayıcıları, gönderim zamanı ve onay metni sürümü inceleme için özel bir Supabase kaydında saklanır. Metin kişisel ayrıntılar içerebilir. İnceleme erişimi yetkili proje sahibiyle sınırlıdır. Bildirim, hesabı daha önce silmezseniz 30 günlük sürenin ardından çalışan saatlik işlemle etkin veritabanından kaldırılır.</p>
+    </section>
+
+    <section>
+      <h2>Hizmet sağlayıcıları, teknik veriler ve güvenlik</h2>
+      <ul>
+        <li><strong>Supabase</strong> kimlik doğrulamayı, veritabanını, dosya sunumunu ve sunucu işlemlerini sağlar. Ana hesap veritabanı Frankfurt, Almanya bölgesindedir. Google girişin kimlik sağlayıcısıdır. OpenRouter ve model sağlayıcıları yalnızca ilgili yapay zekâ isteğinin işlenmesine katılır.</li>
+        <li><strong>Google Firebase Crashlytics ve Google Analytics</strong> yayın sürümünde hataları incelemek ve kullanım ölçümü için etkinleştirilir. Bu hizmetler hata kayıtlarını, teknik cihaz ve uygulama bilgilerini, kurulum tanımlayıcılarını ve ekran açma gibi teknik olayları işleyebilir. Uygulama, bu olaylara hesap kimliği, e-posta, anket, ölçüm, beslenme kaydı veya sohbet içeriği eklemez. Reklam kimliği toplama ve reklam kişiselleştirme kapalıdır. <a href="https://firebase.google.com/support/privacy">Firebase gizlilik ve güvenlik bilgileri</a></li>
+        <li><strong>Google Drive</strong> sunucu ve veritabanının felaket kurtarma için alınan şifreli yedeklerini barındırır.</li>
+        <li><strong>Google Play ve RevenueCat</strong> abonelik işlevi etkin olduğunda ürün ve abonelik durumunu doğrulamak, satın almayı hesaba bağlamak ve kullanım haklarını belirlemek için işlem bilgilerini işler. RevenueCat bu eşlemede Antrivio'nun ürettiği rastgele müşteri tanımlayıcısını kullanır. Ödeme aracınızın bilgilerini Google Play işler.</li>
+        <li><strong>Destek ve gizlilik iletişimi:</strong> E-posta ile yazdığınızda gönderen adresiniz ve paylaştığınız bilgiler talebinizi incelemek, yanıtlamak ve gerektiğinde takibini yapmak için kullanılır. Posta kutusunu Google Gmail sağlar. Lütfen parola, doğrulama kodu ve ödeme bilgisi göndermeyin.</li>
+        <li><strong>GitHub Pages</strong> bu sayfayı yayınlar ve ziyaretçinin IP adresini güvenlik amacıyla kaydeder. Antrivio bu sayfada analiz betiği çalıştırmaz. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages veri toplama açıklaması</a></li>
+      </ul>
+      <p>Ağ aktarımları şifreli bağlantılar üzerinden yapılır. Hesap kayıtlarına erişim, oturum ve sahiplik denetimleriyle sınırlandırılır. Oturum anahtarları ve korunan yerel kayıtlar Android Keystore ile şifreli biçimde saklanır. Hizmet sağlayıcıları verileri Türkiye dışında da işleyebilir.</p>
+    </section>
+
+    <section>
+      <h2>Saklama ve hesap silme</h2>
+      <p>Profil, kayıtlı plan ve bağlı geçmiş, hesabınız açıkken saklanır. Uygulamadan silebildiğiniz kayıtların etkin kopyaları daha erken silinebilir. Hesabınızı <strong>Profil → Hesap ve Tercihler → Hesabı sil</strong> yolundan ayrı onayla silebilirsiniz. Silme işlemi etkin hesap ve oturumları, kişisel planlarınızı, antrenman ve beslenme kayıtlarınızı, ölçümlerinizi, ürün katkılarınızı ve yanıt bildirimlerinizi kaldırır. Teknik yapay zekâ kullanım sayaçlarının hesap ve üretim işi bağlantıları kaldırılır.</p>
+      <p>Uygulama içinden onaylanan hesap silme, işlemi yaptığınız cihazdaki hesabınıza ait yerel kayıtları, taslakları ve kurtarma anahtarını da temizler. Normal çıkış yerel taslakları korur. Başka cihazlardaki yerel kopyaları ilgili cihazın uygulama ayarlarından temizleyebilirsiniz.</p>
+      <p>Silmeden önce alınan şifreli kopyalar yedek döngüsü sonuna kadar kalabilir. Yeni yedek doğrulandığında en az yedi günlük arşivler aktif klasörden çıkarılır. Drive çöp kutusuna taşınan kopyalar normalde 30 gün sonra silinir. Sağlayıcı yedekleri, teknik günlükler ve Analytics kayıtları ilgili hizmet ayarlarının saklama döngülerini izler. Google, Crashlytics yığın izleri ve ilişkili tanımlayıcılar için 90 günün ardından silme sürecini başlatır. <a href="https://supabase.com/docs/guides/platform/backups">Supabase yedekleri</a> · <a href="https://firebase.google.com/support/privacy">Firebase saklama bilgileri</a></p>
+      <p>Hesap silme sırasında Antrivio'nun abonelik eşlemesi kaldırılır. Google Play aboneliğinizi Google Play'den yönetebilirsiniz. Hesap silme işlemi Google Play, RevenueCat veya Firebase'deki teknik ve işlem kayıtları için sağlayıcıya ayrıca silme isteği göndermez. Bu kayıtlar veya destek yazışmaları hakkında bilgi ve silme talepleri için gizlilik iletişim adresini kullanabilirsiniz. <a href="https://support.google.com/googleplay/answer/7018481?hl=tr">Google Play abonelik yönetimi</a></p>
+    </section>
+
+    <section>
+      <h2>Gizlilik soruları ve kişisel veri hakları</h2>
+      <p>Geçerli mevzuat uyarınca kişisel verileriniz hakkında bilgi, düzeltme veya silme isteyebilirsiniz. KVKK kapsamındaki haklarınız, diğerlerinin yanı sıra, verilerinizin işlenme amacını ve aktarıldığı tarafları öğrenmeyi, yalnızca otomatik analiz sonucunda aleyhinize oluşan bir sonuca itiraz etmeyi ve kanuna aykırı işleme nedeniyle uğranan zararın giderilmesini istemeyi kapsar.</p>
+      <p>Gizlilikle ilgili sorularınızı ve başvuru yöntemine ilişkin bilgi isteklerinizi <a href="mailto:bugrahantopal.dev@gmail.com">bugrahantopal.dev@gmail.com</a> adresine gönderebilirsiniz.</p>
+    </section>
+  </main>
+</body>
+</html>
